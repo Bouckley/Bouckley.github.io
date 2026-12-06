@@ -5,8 +5,8 @@
 
 export const personalInfo = {
   name: "Jordan Santos-Bouckley",
-  headline: "AI & Data Analyst @ CIBC | Computer Science @ Queen's University",
-  subtext: "I like taking messy operational data and turning it into something a team can actually decide on. Right now I'm at CIBC, where I build the analytics and automation behind an inventory of over 40,000 enterprise assets.",
+  headline: "Software Engineer Intern @ CIBC | Computer Science @ Queen's University",
+  subtext: "I love building software people actually use, from an encrypted home cloud for my family to AI voice agents at hackathons. I like owning work end to end, from design and code to testing and shipping.",
   email: "jordanbouckley@gmail.com",
   phone: "(905)-449-2188",
   github: "https://github.com/Bouckley",
@@ -17,18 +17,18 @@ export const personalInfo = {
 };
 
 export const quickStats = [
-  { label: "Enterprise assets automated", value: "40K+" },
-  { label: "Work orders analyzed", value: "20K+" },
+  { label: "Tests in Cloud Box CI", value: "600+" },
+  { label: "Enterprise assets scored", value: "40K+" },
   { label: "Manual review time cut", value: "50%" },
 ];
 
 export const aboutBio = {
-  intro: `I'm a Computer Science student at Queen's University, graduating in ${personalInfo.expectedGrad}. Most of what I build starts with a dataset nobody has had time to clean and ends with a dashboard, a scoring model, or a script that saves someone a few hundred hours of manual work. My favourite part is the moment a pile of records finally says something useful. Outside of that I spend a lot of time on side projects, usually as an excuse to learn a new piece of the stack properly.`,
+  intro: `I'm a Computer Science student at Queen's University, graduating in ${personalInfo.expectedGrad}. I love building software people actually use, whether that's an end-to-end encrypted home cloud for my family or an AI voice agent that phones hotels at a hackathon. I enjoy owning work end to end, from design and code to testing and shipping, and I want to keep growing as a full-stack engineer on teams that ship often. Right now I'm a Software Engineer Intern on CIBC's Cyber Crime Tech team and at MetaHR.`,
   interests: [
-    "Digging through data and making it make sense",
     "Full-stack development, front to back",
+    "Owning a feature from design through shipping",
     "Putting AI to work on real problems",
-    "Security fundamentals",
+    "Security and encryption fundamentals",
     "Testing, and the bugs it catches early",
   ],
   hobbies: [
@@ -79,6 +79,21 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    id: "7",
+    title: "Cloud Box",
+    description: "A self-hosted, end-to-end encrypted home cloud I'm building so my family can keep their files and photos on hardware we own.",
+    longDescription: "Cloud Box is a self-hosted alternative to commercial cloud storage, built for my family. Files are encrypted on the device with libsodium before they ever reach the server, so the box at home only ever stores ciphertext. The backend is a Go server on SQLite and the front end is a React web app in TypeScript. I'm treating it like production software: the project runs 600+ tests in CI so changes to the crypto or the sync logic can't quietly break anything.",
+    category: "security",
+    techStack: ["Go", "TypeScript", "React", "SQLite", "libsodium"],
+    role: "Solo Developer",
+    features: [
+      "End-to-end encryption with libsodium, so the server only sees ciphertext",
+      "Go server backed by SQLite",
+      "React web app written in TypeScript",
+      "600+ tests running in CI",
+    ],
+  },
   {
     id: "6",
     title: "Hotel Spot",
@@ -180,15 +195,15 @@ export const projects: Project[] = [
 export const skillCategories = [
   {
     name: "Languages",
-    skills: ["Java", "Python", "JavaScript", "TypeScript", "HTML/CSS", "Bash", "C++", "C", "C#", "SQL"],
+    skills: ["TypeScript", "JavaScript", "Python", "Go", "Java", "SQL", "HTML/CSS", "Bash", "C++", "C", "C#"],
   },
   {
     name: "Frameworks & Libraries",
-    skills: ["Node.js", "React.js", "Flask", "Express", "Tailwind CSS", "Pandas", "NumPy", "Playwright", "Pytest"],
+    skills: ["React", "React Native", "Node.js", "Express", "Flask", "Tailwind CSS", "Pydantic", "Streamlit", "Pandas", "NumPy", "Playwright", "Pytest", "libsodium"],
   },
   {
     name: "Developer Tools",
-    skills: ["VS Code", "GitHub", "Docker", "Eclipse", "AWS", "Jupyter Notebooks", "Git", "VirtualBox", "Splunk", "Linux", "Postman", "Vite", "REST APIs", "PowerBI", "Excel"],
+    skills: ["Git", "GitHub", "Docker", "AWS (Bedrock)", "Databricks", "Supabase", "PostgreSQL/PostGIS", "SQLite", "ServiceNow", "Twilio", "ElevenLabs", "Mapbox", "Linux", "Postman", "Vite", "REST APIs", "Splunk", "Jupyter Notebooks", "PowerBI", "Excel"],
   },
 ];
 
@@ -200,6 +215,11 @@ export type Certificate = {
 };
 
 export const certificates: Certificate[] = [
+  {
+    name: "Mathematics for Machine Learning and Data Science Specialization",
+    issuer: "DeepLearning.AI",
+    date: "",
+  },
   {
     name: "Filipino Most Outstanding Student Award",
     issuer: "Filipino Community Award",
@@ -249,17 +269,41 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
+    title: "Software Engineer Intern",
+    company: "CIBC – Cyber Crime Tech",
+    location: "Toronto, ON",
+    startDate: "Dec 2026",
+    endDate: "Present",
+    description: [
+      "Working on a full-stack team building Node.js, React, and TypeScript apps on data services in CIBC's EDGE Databricks platform",
+      "Shipping through GitHub Cloud, ServiceNow, and security scanning as part of the team's delivery pipeline",
+    ],
+    techUsed: ["Node.js", "React", "TypeScript", "Databricks", "GitHub", "ServiceNow"],
+  },
+  {
+    title: "Software Engineer Intern",
+    company: "MetaHR",
+    location: "Remote",
+    startDate: "Aug 2026",
+    endDate: "Present",
+    description: [
+      "Build and maintain features for a production React/Node.js web app, containerized with Docker",
+      "Fix bugs, write unit tests, and take part in code reviews on an Agile team shipping on a regular release cycle",
+    ],
+    techUsed: ["React", "Node.js", "Docker", "Unit Testing", "Agile"],
+  },
+  {
     title: "AI & Data Analyst, Risk Asset Management",
     company: "CIBC",
     location: "Toronto, ON",
     startDate: "May 2026",
-    endDate: "Present",
+    endDate: "Dec 2026",
     description: [
-      "Replaced manual asset-remediation review with rules-based algorithms covering 40,000+ enterprise assets, cutting the time that review takes in half",
-      "Mapped the risk profile across those 40,000+ assets so the team could fix the riskiest things first",
-      "Brought the analysis to stakeholders in a form they could decide on, which is where most of it ends up mattering",
+      "Built algorithms to score and rank risk across 40,000+ enterprise assets so the team could fix the riskiest things first",
+      "Automated remediation decisions with rules-based logic, replacing manual review and cutting review time by 50%",
+      "Built an AI agent that validates CIBC asset lifecycle dates against dates published online",
     ],
-    techUsed: ["Python", "SQL", "ServiceNow CMDB", "Data Analysis"],
+    techUsed: ["Python", "SQL", "ServiceNow CMDB", "AI Agents"],
   },
   {
     title: "Data Analyst Intern",
@@ -268,8 +312,8 @@ export const experiences: Experience[] = [
     startDate: "May 2025",
     endDate: "Aug 2025",
     description: [
-      "Worked through 20,000+ work orders across a 200+ vehicle fleet with SQL, Python (Pandas, NumPy), Maximo, and Excel",
-      "Tracked down the data-quality problems clogging the maintenance database and made reporting 50% faster",
+      "Analyzed 20,000+ work orders across a 200+ vehicle fleet with SQL, Python (Pandas, NumPy), Maximo, and Excel",
+      "Resolved the data-quality issues clogging the maintenance database, improving reporting efficiency by 50%",
       "Built Power BI dashboards that finally gave the team a clear read on fleet KPIs and cost per service hour",
       "Sat with maintenance and operations to turn those numbers into real scheduling and retirement calls",
     ],

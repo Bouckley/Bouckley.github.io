@@ -54,7 +54,7 @@ const SkillsSection = () => {
                       >
                         <h4 className="font-medium mb-1">{cert.name}</h4>
                         <p className="text-sm text-muted-foreground mb-2">
-                          {cert.issuer} • {cert.date}
+                          {cert.issuer}{cert.date && ` • ${cert.date}`}
                         </p>
                         {cert.credentialUrl && (
                           <a
