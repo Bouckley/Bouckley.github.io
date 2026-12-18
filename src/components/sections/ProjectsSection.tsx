@@ -126,7 +126,7 @@ const ProjectsSection = () => {
                         rel="noopener noreferrer"
                       >
                         <Github className="mr-1.5 h-4 w-4" />
-                        Code
+                        {project.isOverviewRepo ? "Overview" : "Code"}
                       </a>
                     </Button>
                   )}
@@ -243,7 +243,7 @@ const ProjectsSection = () => {
                         rel="noopener noreferrer"
                       >
                         <Github className="mr-2 h-4 w-4" />
-                        View Code
+                        {selectedProject.isOverviewRepo ? "View Overview" : "View Code"}
                       </a>
                     </Button>
                   )}

@@ -72,6 +72,8 @@ export type Project = {
   techStack: string[];
   role: string;
   githubUrl?: string;
+  /** Set when the repo is a write-up without source code, so the link isn't labelled "Code" */
+  isOverviewRepo?: boolean;
   youtubeUrl?: string;
   liveUrl?: string;
   features?: string[];
@@ -87,6 +89,8 @@ export const projects: Project[] = [
     category: "security",
     techStack: ["Go", "TypeScript", "React", "SQLite", "libsodium"],
     role: "Solo Developer",
+    githubUrl: "https://github.com/Bouckley/cloud-box-overview",
+    isOverviewRepo: true,
     features: [
       "End-to-end encryption with libsodium, so the server only sees ciphertext",
       "Go server backed by SQLite",
@@ -121,6 +125,8 @@ export const projects: Project[] = [
     category: "software",
     techStack: ["React Native", "TypeScript", "Mapbox GL", "Supabase", "PostGIS", "PostgreSQL"],
     role: "Full-Stack Developer",
+    githubUrl: "https://github.com/Bouckley/roamer-showcase",
+    isOverviewRepo: true,
     features: [
       "Friends' posts appear as landmarks on a live map",
       "PostGIS with GIST indexing keeps nearby-post lookups quick",
